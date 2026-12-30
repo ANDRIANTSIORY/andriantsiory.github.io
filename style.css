@@ -96,3 +96,7 @@ footer.footer{margin-top:auto}
 }
 
 @media(max-width:900px){.menu-toggle{display:none}.js .menu-toggle{display:grid;flex-shrink:0}.brand{flex:1;min-width:0}.brand-name{min-width:0}}
+
+.justifier {
+        text-align: justify;
+    }
